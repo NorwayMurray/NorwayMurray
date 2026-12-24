@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi everyone, I'm NorwayMurray
 
-<!--
-**NorwayMurray/NorwayMurray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · Lithuanian, Catalan & a bit of Spanish
 
-Here are some ideas to get you started:
+> Yo 📝 Data engineer — learning German & Hungarian — skateboarding 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- `Bash`
+- `C`
+- `Go`
+- `TypeScript & React`
+- `Lua`
+- `Julia`
+
+### About me
+
+- 📍 Based in Berkeley, CA
+- 🔭 Currently building a game prototype
+- 💬 Ask me about CLI design
+- 🎯 Interested in type systems and open source
+
+### Interests
+
+- type systems
+- open source
+- automation
+
+### Spoken languages
+
+- Speaks Finnish
+
+### These days
+
+- 🔨 Building a Rust rewrite of something
+- 📚 Learning Julia and C
+
+_Thanks for stopping by!_
